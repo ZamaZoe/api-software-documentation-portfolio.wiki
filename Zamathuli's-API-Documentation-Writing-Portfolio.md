@@ -25,7 +25,14 @@ stores...
 
 If you need to authenticate via bearer auth (e.g., for a cross-origin request), use -H "Authorization: Bearer `**sk_test_51MW2PiGfIIv3cJxutyBMxrZbqziBf8piqrEjY6GjqQBMOQXlL1cfou8ZREWSUQEfCCXqHKbWO43ftEDTkhEroncg00BlgKcaUH"**` instead of -u `**sk_test_51MW2PiGfIIv3cJxutyBMxrZbqziBf8piqrEjY6GjqQBMOQXlL1cfou8ZREWSUQEfCCXqHKbWO43ftEDTkhEroncg00BlgKcaUH**`.
 
-## Requests and responses of the Stripe API
+## Requests and responses of the Stripe API           
+
+`GET : {{baseUrl}}/v1/balance`
+
+
+                                                         
+
+
 what are the requests you can make
 what can you expect as a response
 
