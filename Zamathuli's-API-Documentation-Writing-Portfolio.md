@@ -41,6 +41,9 @@ This API allows you to check the balance of the credit card that is being charge
 
 ### This exercise aims to take one functionality and explain it in detail. 
 
+### Balance
+You can use the balance request to find out what's the amount available on the credit card.
+
 
 
 
