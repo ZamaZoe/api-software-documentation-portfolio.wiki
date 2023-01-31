@@ -14,3 +14,50 @@ stores...
 
 
 ## How to authenticate to the Stripe API
+...you need to obtain the API key
+...Steps to get the API key
+...the types of authentication supported by Stripe API
+- bearer token, explain and give an example of how it looks like
+- OAuth
+- normal authentication
+
+![authentication1](https://user-images.githubusercontent.com/105212105/215740834-5440ab86-04e2-48b1-ae00-cf7a367f8272.png)
+
+If you need to authenticate via bearer auth (e.g., for a cross-origin request), use -H "Authorization: Bearer sk_test_51MW2PiGfIIv3cJxutyBMxrZbqziBf8piqrEjY6GjqQBMOQXlL1cfou8ZREWSUQEfCCXqHKbWO43ftEDTkhEroncg00BlgKcaUH" instead of -u sk_test_51MW2PiGfIIv3cJxutyBMxrZbqziBf8piqrEjY6GjqQBMOQXlL1cfou8ZREWSUQEfCCXqHKbWO43ftEDTkhEroncg00BlgKcaUH.
+
+## Requests and responses of the Stripe API
+what are the requests you can make
+what can you expect as a response
+
+## Functionality
+What can you do with this particular API, or what can one do using the Stipe API?
+As a developer, you can use the Stripe API for the following functions listed below: 
+- Check balance, check the balance on the credit card. 
+- create charges
+- create customers
+- create different events
+You can summarize all these functionalities.
+This API allows you to check the balance of the credit card that is being charged.  
+
+### This exercise aims to take one functionality and explain it in detail. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
