@@ -50,21 +50,50 @@ You can use the balance request to find out what's the amount available on the c
 `GET` operation 
 End-point - 
 
+### Responses
 
+The response will return the standard code 
+Response code `200: OK`
 
+`{
+  "object": "balance",
+  "available": [
+    {
+      "amount": 0,
+      "currency": "usd",
+      "source_types": {
+        "card": 0
+      }
+    }
+  ],
+  "livemode": false,
+  "pending": [
+    {
+      "amount": 0,
+      "currency": "usd",
+      "source_types": {
+        "card": 0
+      }
+    }
+  ]
+}`
 
+### Parameters: document what the developers have given in value pairs etc. 
+parameter 1: this is when you should use
+it is a string and integer
+it's optional
+it mandatory
+prefixed values 
+given example
 
+Test this parameter and see if it is working 
+send the request to see if it dies precisely what you will be documenting.
 
+Document all types of responses to expect, such as bad request, unprocessable entity, not found, internal error, module not found...
 
+## Documentation of an API
 
-
-
-
-
-
-
-
-
-
+- test it and then document
+-if it fails, you go back to the developer and work it out together until it works, then you can document it. 
 
 
