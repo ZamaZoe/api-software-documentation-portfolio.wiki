@@ -1,0 +1,9 @@
+# Responses 
+`Code 400`
+`Code 500`
+`Code 501`
+`Code 409`
+`Code 422`
+`Code 404`
+`Code 200`
+`Code 201`
