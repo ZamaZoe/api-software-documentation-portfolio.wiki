@@ -23,7 +23,7 @@ stores...
 
 ![authentication1](https://user-images.githubusercontent.com/105212105/215740834-5440ab86-04e2-48b1-ae00-cf7a367f8272.png)
 
-If you need to authenticate via bearer auth (e.g., for a cross-origin request), use -H "Authorization: Bearer sk_test_51MW2PiGfIIv3cJxutyBMxrZbqziBf8piqrEjY6GjqQBMOQXlL1cfou8ZREWSUQEfCCXqHKbWO43ftEDTkhEroncg00BlgKcaUH" instead of -u sk_test_51MW2PiGfIIv3cJxutyBMxrZbqziBf8piqrEjY6GjqQBMOQXlL1cfou8ZREWSUQEfCCXqHKbWO43ftEDTkhEroncg00BlgKcaUH.
+If you need to authenticate via bearer auth (e.g., for a cross-origin request), use -H "Authorization: Bearer `**sk_test_51MW2PiGfIIv3cJxutyBMxrZbqziBf8piqrEjY6GjqQBMOQXlL1cfou8ZREWSUQEfCCXqHKbWO43ftEDTkhEroncg00BlgKcaUH"**` instead of -u `**sk_test_51MW2PiGfIIv3cJxutyBMxrZbqziBf8piqrEjY6GjqQBMOQXlL1cfou8ZREWSUQEfCCXqHKbWO43ftEDTkhEroncg00BlgKcaUH**`.
 
 ## Requests and responses of the Stripe API
 what are the requests you can make
@@ -43,8 +43,12 @@ This API allows you to check the balance of the credit card that is being charge
 
 ### Balance
 You can use the balance request to find out what's the amount available on the credit card.
+- You can perform a get operation
+- this is the only operation you can perform for this request. 
+- End-point for this operation :`{{baseUrl}}/v1/balance`
 
-
+`GET` operation 
+End-point - 
 
 
 
